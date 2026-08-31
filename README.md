@@ -77,7 +77,7 @@ highlights:
       <h3 align="center">⚡ Aurex</h3>
       <p align="center">
         <b>High-Performance C++ Trading Core & Binary Gateway</b><br/>
-        <a href="https://github.com/ayon380/Aurex"><b>💻 GitHub Repository</b></a>
+        <a href="https://github.com/ayon380/stock-exchange-engine"><b>💻 GitHub Repository</b></a>
       </p>
       <ul>
         <li>Deterministic ultra-low latency matching engine in C++17/20 with contiguous memory pools.</li>
