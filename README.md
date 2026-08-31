@@ -1,21 +1,17 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,5,10&height=220&section=header&text=Hi%20there,%20I'm%20Ayon%20Sarkar%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Development%20Engineer%20%7C%20Full-Stack,%20Distributed%20Systems%20%26%20AI%20Platforms&descAlignY=58&descAlign=50" width="100%"/>
-</div>
 
-<div align="center">
+# ⚡ Hi there, I'm Ayon Sarkar 👋
 
-  <a href="https://github.com/ayon380">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+Scalable+0-to-1+Full-Stack+%26+Cloud+Platforms;High-Throughput+Distributed+Pipelines+%26+Kafka+Streaming;Engineered+Aptinova+(100%2F100+Lighthouse+AI+SaaS);Juspay+Hiring+Challenge+Top+0.2%25+(Top+500%2F266k%2B);IEEE+Published+Researcher+%26+Technical+Reviewer" alt="Typing SVG" />
-  </a>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&height=50&lines=Software+Development+Engineer+1;Building+Scalable+0-to-1+Full-Stack+%26+Cloud+Platforms;High-Throughput+Distributed+Pipelines+%26+Kafka+Streaming;Engineered+Aptinova+(100%2F100+Lighthouse+AI+SaaS);Juspay+Hiring+Challenge+Top+0.2%25+(Top+500%2F266k%2B);IEEE+Published+Researcher+%26+Technical+Reviewer)](https://github.com/ayon380)
 
-  <br/>
+<br/>
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayon380/)
-  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayon380)
-  [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/ayon380/)
-  [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ayon380)
-  [![IEEE Xplore](https://img.shields.io/badge/IEEE_Xplore-00629B?style=for-the-badge&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/10503015)
-  [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayon380@icloud.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayon380/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayon380)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/ayon380/)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ayon380)
+[![IEEE Xplore](https://img.shields.io/badge/IEEE_Xplore-00629B?style=for-the-badge&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/10503015)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayon380@icloud.com)
 
 </div>
 
@@ -144,16 +140,10 @@ highlights:
 ### 📊 GitHub Activity & Metrics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ayon380&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="175" alt="Ayon's GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ayon380&theme=tokyonight&hide_border=true" height="175" alt="Ayon's GitHub Streak" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=ayon380&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="175" alt="Ayon's GitHub Stats" />
+  <img src="https://streak-stats.demolab.com/?user=ayon380&theme=tokyonight&hide_border=true" height="175" alt="Ayon's GitHub Streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayon380&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" alt="Top Languages" />
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,5,10&height=100&section=footer" width="100%"/>
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ayon380&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" alt="Top Languages" />
 </div>
